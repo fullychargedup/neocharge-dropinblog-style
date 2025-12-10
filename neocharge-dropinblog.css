@@ -1,0 +1,9 @@
+/* Force all DropInBlog text to render black */
+.dib-post * {
+    color: #000 !important;
+}
+
+/* Ensure links stay visible */
+.dib-post a {
+    color: #0066cc !important;
+}
